@@ -1,0 +1,3 @@
+idea,reach,impact,confidence_pct,effort_person_months,rice_score,notes
+Example idea A,80,1,70,2,=B2*C2*(D2/100)/E2,reach = % of users per period; impact = 0.25/0.5/1/2/3
+Example idea B,40,2,50,3,=B3*C3*(D3/100)/E3,
